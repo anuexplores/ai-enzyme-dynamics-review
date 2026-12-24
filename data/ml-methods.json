@@ -229,7 +229,7 @@
     "month": 12,
     "topic": "Specificity and kinetic parameters",
     "topic_code": "S",
-    "provides": "$k_\\\\mathrm{cat}$ and $K_\\\\mathrm{M}$ from sequence"
+    "provides": "kcat and KM from sequence"
   },
   {
     "name": "DynamicBind",
@@ -349,7 +349,7 @@
     "month": 2,
     "topic": "Specificity and kinetic parameters",
     "topic_code": "S",
-    "provides": "$k_\\\\mathrm{cat}$, $K_\\\\mathrm{M}$, $K_\\\\mathrm{i}$ with uncertainty"
+    "provides": "kcat, KM, Ki with uncertainty"
   },
   {
     "name": "AFsample2",
@@ -365,7 +365,7 @@
     "month": 3,
     "topic": "Specificity and kinetic parameters",
     "topic_code": "S",
-    "provides": "$k_\\\\mathrm{cat}$ for enzyme engineering"
+    "provides": "kcat for enzyme engineering"
   },
   {
     "name": "DeepAllo",
@@ -453,7 +453,7 @@
     "month": 8,
     "topic": "Dynamics predicted from sequence",
     "topic_code": "D",
-    "provides": "$\\\\mu$s--ms motion, from sequence"
+    "provides": "microsecond-to-millisecond motion, from sequence"
   },
   {
     "name": "ESMDynamic",

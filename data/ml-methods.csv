@@ -27,7 +27,7 @@ mlcolvar,2023,7,"Metastable states, kinetics and pathways",K,one library for lea
 AF-Cluster,2023,11,Conformational ensembles,E,states by clustering the alignment
 ITO,2023,12,"Metastable states, kinetics and pathways",K,dynamics at several time resolutions
 Timewarp,2023,12,"Metastable states, kinetics and pathways",K,MD steps far longer than an integrator
-UniKP,2023,12,Specificity and kinetic parameters,S,$k_\\mathrm{cat}$ and $K_\\mathrm{M}$ from sequence
+UniKP,2023,12,Specificity and kinetic parameters,S,kcat and KM from sequence
 DynamicBind,2024,2,Binding with conformational change,B,pocket rearranges around the ligand
 NeuralPLexer,2024,2,Binding with conformational change,B,state-specific complexes
 AlphaFold3,2024,5,Binding with conformational change,B,"co-folds ligands, cofactors, ions"
@@ -42,9 +42,9 @@ Cfold,2024,8,Conformational ensembles,E,predict alternative folded conformations
 Boltz-1/Chai-1,2024,11,Binding with conformational change,B,co-fold proteins with ligands under a permissive licence
 MDGen,2024,12,"Metastable states, kinetics and pathways",K,"generate trajectories, not snapshots"
 ESM3,2025,1,Conformational ensembles,E,"sequence, structure and function"
-CatPred,2025,2,Specificity and kinetic parameters,S,"$k_\\mathrm{cat}$, $K_\\mathrm{M}$, $K_\\mathrm{i}$ with uncertainty"
+CatPred,2025,2,Specificity and kinetic parameters,S,"kcat, KM, Ki with uncertainty"
 AFsample2,2025,3,Conformational ensembles,E,ensembles by perturbing AF2
-CataPro,2025,3,Specificity and kinetic parameters,S,$k_\\mathrm{cat}$ for enzyme engineering
+CataPro,2025,3,Specificity and kinetic parameters,S,kcat for enzyme engineering
 DeepAllo,2025,5,Allosteric sites,A,allosteric sites from a sequence model
 Boltz-2,2025,6,Binding with conformational change,B,structure together with binding affinity
 BioEmu,2025,7,Conformational ensembles,E,equilibrium populations at scale
@@ -55,7 +55,7 @@ Mac-Diff,2026,2,Conformational ensembles,E,generate ensembles for proteins unsee
 Generative MD,2026,4,"Metastable states, kinetics and pathways",K,bridge fs to ns time steps
 Allosteric pLM,2026,5,Allosteric sites,A,rank allosteric sites with an energy-landscape reading
 DeepPath,2026,5,"Metastable states, kinetics and pathways",K,transition paths with physics labels
-Dyna-1,2026,8,Dynamics predicted from sequence,D,"$\\mu$s--ms motion, from sequence"
+Dyna-1,2026,8,Dynamics predicted from sequence,D,"microsecond-to-millisecond motion, from sequence"
 ESMDynamic,2026,8,Dynamics predicted from sequence,D,dynamic contact maps from sequence
 MMAllo,2026,8,Allosteric sites,A,allosteric sites and their mutations
 IDPFold2,2026,12,Conformational ensembles,E,predict ensembles for multidomain proteins and complexes
