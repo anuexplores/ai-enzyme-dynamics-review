@@ -1,0 +1,482 @@
+[
+  {
+    "name": "AlloPred",
+    "year": 2015,
+    "month": 10,
+    "topic": "Allosteric sites",
+    "topic_code": "A",
+    "provides": "rank pockets likely to be allosteric"
+  },
+  {
+    "name": "CryptoSite",
+    "year": 2016,
+    "month": 2,
+    "topic": "Cryptic pockets and binding sites",
+    "topic_code": "P",
+    "provides": "flag residues where pockets may open"
+  },
+  {
+    "name": "DeepSite",
+    "year": 2017,
+    "month": 5,
+    "topic": "Cryptic pockets and binding sites",
+    "topic_code": "P",
+    "provides": "locate ligand sites from structure"
+  },
+  {
+    "name": "VAMPnets",
+    "year": 2017,
+    "month": 12,
+    "topic": "Metastable states, kinetics and pathways",
+    "topic_code": "K",
+    "provides": "kinetic model, no hand-picked features"
+  },
+  {
+    "name": "RAVE",
+    "year": 2018,
+    "month": 5,
+    "topic": "Metastable states, kinetics and pathways",
+    "topic_code": "K",
+    "provides": "learns the coordinate while biasing"
+  },
+  {
+    "name": "TAE / VDE",
+    "year": 2018,
+    "month": 6,
+    "topic": "Metastable states, kinetics and pathways",
+    "topic_code": "K",
+    "provides": "capture slow motions that TICA misses"
+  },
+  {
+    "name": "P2Rank",
+    "year": 2018,
+    "month": 8,
+    "topic": "Cryptic pockets and binding sites",
+    "topic_code": "P",
+    "provides": "rank binding sites at scale"
+  },
+  {
+    "name": "SRVs",
+    "year": 2019,
+    "month": 6,
+    "topic": "Metastable states, kinetics and pathways",
+    "topic_code": "K",
+    "provides": "nonlinear slow modes, no preset states"
+  },
+  {
+    "name": "Boltzmann gen.",
+    "year": 2019,
+    "month": 9,
+    "topic": "Conformational ensembles",
+    "topic_code": "E",
+    "provides": "draw independent equilibrium samples with exact weights"
+  },
+  {
+    "name": "DeepDriveMD",
+    "year": 2019,
+    "month": 11,
+    "topic": "Metastable states, kinetics and pathways",
+    "topic_code": "K",
+    "provides": "choose where to simulate next"
+  },
+  {
+    "name": "PASSer",
+    "year": 2021,
+    "month": 2,
+    "topic": "Allosteric sites",
+    "topic_code": "A",
+    "provides": "screen candidate allosteric pockets"
+  },
+  {
+    "name": "AlphaFold2",
+    "year": 2021,
+    "month": 7,
+    "topic": "Conformational ensembles",
+    "topic_code": "E",
+    "provides": "a reliable structure to start from"
+  },
+  {
+    "name": "DeepPocket",
+    "year": 2021,
+    "month": 8,
+    "topic": "Cryptic pockets and binding sites",
+    "topic_code": "P",
+    "provides": "segment the shape of a detected pocket"
+  },
+  {
+    "name": "Deep-TICA",
+    "year": 2021,
+    "month": 10,
+    "topic": "Metastable states, kinetics and pathways",
+    "topic_code": "K",
+    "provides": "use learned slow modes as biasing CVs"
+  },
+  {
+    "name": "MSA subsample",
+    "year": 2022,
+    "month": 3,
+    "topic": "Conformational ensembles",
+    "topic_code": "E",
+    "provides": "obtain alternative functional states from AlphaFold2"
+  },
+  {
+    "name": "GraphVAMPNet",
+    "year": 2022,
+    "month": 4,
+    "topic": "Metastable states, kinetics and pathways",
+    "topic_code": "K",
+    "provides": "kinetic model from the graph"
+  },
+  {
+    "name": "EquiBind",
+    "year": 2022,
+    "month": 7,
+    "topic": "Binding with conformational change",
+    "topic_code": "B",
+    "provides": "one-shot pose prediction"
+  },
+  {
+    "name": "PASSer2.0",
+    "year": 2022,
+    "month": 7,
+    "topic": "Allosteric sites",
+    "topic_code": "A",
+    "provides": "automated allosteric-site ranking"
+  },
+  {
+    "name": "idpGAN",
+    "year": 2023,
+    "month": 2,
+    "topic": "Conformational ensembles",
+    "topic_code": "E",
+    "provides": "ensembles for disordered regions"
+  },
+  {
+    "name": "AF2 pockets",
+    "year": 2023,
+    "month": 3,
+    "topic": "Cryptic pockets and binding sites",
+    "topic_code": "P",
+    "provides": "open cryptic pockets without running simulation"
+  },
+  {
+    "name": "PocketMiner",
+    "year": 2023,
+    "month": 3,
+    "topic": "Cryptic pockets and binding sites",
+    "topic_code": "P",
+    "provides": "cryptic pockets from one structure"
+  },
+  {
+    "name": "AF2-RAVE",
+    "year": 2023,
+    "month": 5,
+    "topic": "Conformational ensembles",
+    "topic_code": "E",
+    "provides": "rank AF2 states by Boltzmann weight"
+  },
+  {
+    "name": "DiffDock",
+    "year": 2023,
+    "month": 5,
+    "topic": "Binding with conformational change",
+    "topic_code": "B",
+    "provides": "blind docking as a diffusion process"
+  },
+  {
+    "name": "AF2 enzymes",
+    "year": 2023,
+    "month": 6,
+    "topic": "Conformational ensembles",
+    "topic_code": "E",
+    "provides": "map enzyme conformational heterogeneity for design"
+  },
+  {
+    "name": "mlcolvar",
+    "year": 2023,
+    "month": 7,
+    "topic": "Metastable states, kinetics and pathways",
+    "topic_code": "K",
+    "provides": "one library for learned CVs"
+  },
+  {
+    "name": "AF-Cluster",
+    "year": 2023,
+    "month": 11,
+    "topic": "Conformational ensembles",
+    "topic_code": "E",
+    "provides": "states by clustering the alignment"
+  },
+  {
+    "name": "ITO",
+    "year": 2023,
+    "month": 12,
+    "topic": "Metastable states, kinetics and pathways",
+    "topic_code": "K",
+    "provides": "dynamics at several time resolutions"
+  },
+  {
+    "name": "Timewarp",
+    "year": 2023,
+    "month": 12,
+    "topic": "Metastable states, kinetics and pathways",
+    "topic_code": "K",
+    "provides": "MD steps far longer than an integrator"
+  },
+  {
+    "name": "UniKP",
+    "year": 2023,
+    "month": 12,
+    "topic": "Specificity and kinetic parameters",
+    "topic_code": "S",
+    "provides": "$k_\\\\mathrm{cat}$ and $K_\\\\mathrm{M}$ from sequence"
+  },
+  {
+    "name": "DynamicBind",
+    "year": 2024,
+    "month": 2,
+    "topic": "Binding with conformational change",
+    "topic_code": "B",
+    "provides": "pocket rearranges around the ligand"
+  },
+  {
+    "name": "NeuralPLexer",
+    "year": 2024,
+    "month": 2,
+    "topic": "Binding with conformational change",
+    "topic_code": "B",
+    "provides": "state-specific complexes"
+  },
+  {
+    "name": "AlphaFold3",
+    "year": 2024,
+    "month": 5,
+    "topic": "Binding with conformational change",
+    "topic_code": "B",
+    "provides": "co-folds ligands, cofactors, ions"
+  },
+  {
+    "name": "DiG",
+    "year": 2024,
+    "month": 5,
+    "topic": "Conformational ensembles",
+    "topic_code": "E",
+    "provides": "sample the equilibrium distribution"
+  },
+  {
+    "name": "Str2Str",
+    "year": 2024,
+    "month": 5,
+    "topic": "Conformational ensembles",
+    "topic_code": "E",
+    "provides": "zero-shot sampling, no MD training data"
+  },
+  {
+    "name": "Umol",
+    "year": 2024,
+    "month": 5,
+    "topic": "Binding with conformational change",
+    "topic_code": "B",
+    "provides": "flexible complexes from sequence alone"
+  },
+  {
+    "name": "Committor",
+    "year": 2024,
+    "month": 6,
+    "topic": "Metastable states, kinetics and pathways",
+    "topic_code": "K",
+    "provides": "characterise the transition-state ensemble"
+  },
+  {
+    "name": "AlphaFlow",
+    "year": 2024,
+    "month": 7,
+    "topic": "Conformational ensembles",
+    "topic_code": "E",
+    "provides": "AlphaFold2 as an ensemble generator"
+  },
+  {
+    "name": "ConfDiff",
+    "year": 2024,
+    "month": 7,
+    "topic": "Conformational ensembles",
+    "topic_code": "E",
+    "provides": "force guidance keeps states physical"
+  },
+  {
+    "name": "SPIB-MetaD",
+    "year": 2024,
+    "month": 7,
+    "topic": "Metastable states, kinetics and pathways",
+    "topic_code": "K",
+    "provides": "compute residence times from a learned coordinate"
+  },
+  {
+    "name": "Cfold",
+    "year": 2024,
+    "month": 8,
+    "topic": "Conformational ensembles",
+    "topic_code": "E",
+    "provides": "predict alternative folded conformations"
+  },
+  {
+    "name": "Boltz-1/Chai-1",
+    "year": 2024,
+    "month": 11,
+    "topic": "Binding with conformational change",
+    "topic_code": "B",
+    "provides": "co-fold proteins with ligands under a permissive licence"
+  },
+  {
+    "name": "MDGen",
+    "year": 2024,
+    "month": 12,
+    "topic": "Metastable states, kinetics and pathways",
+    "topic_code": "K",
+    "provides": "generate trajectories, not snapshots"
+  },
+  {
+    "name": "ESM3",
+    "year": 2025,
+    "month": 1,
+    "topic": "Conformational ensembles",
+    "topic_code": "E",
+    "provides": "sequence, structure and function"
+  },
+  {
+    "name": "CatPred",
+    "year": 2025,
+    "month": 2,
+    "topic": "Specificity and kinetic parameters",
+    "topic_code": "S",
+    "provides": "$k_\\\\mathrm{cat}$, $K_\\\\mathrm{M}$, $K_\\\\mathrm{i}$ with uncertainty"
+  },
+  {
+    "name": "AFsample2",
+    "year": 2025,
+    "month": 3,
+    "topic": "Conformational ensembles",
+    "topic_code": "E",
+    "provides": "ensembles by perturbing AF2"
+  },
+  {
+    "name": "CataPro",
+    "year": 2025,
+    "month": 3,
+    "topic": "Specificity and kinetic parameters",
+    "topic_code": "S",
+    "provides": "$k_\\\\mathrm{cat}$ for enzyme engineering"
+  },
+  {
+    "name": "DeepAllo",
+    "year": 2025,
+    "month": 5,
+    "topic": "Allosteric sites",
+    "topic_code": "A",
+    "provides": "allosteric sites from a sequence model"
+  },
+  {
+    "name": "Boltz-2",
+    "year": 2025,
+    "month": 6,
+    "topic": "Binding with conformational change",
+    "topic_code": "B",
+    "provides": "structure together with binding affinity"
+  },
+  {
+    "name": "BioEmu",
+    "year": 2025,
+    "month": 7,
+    "topic": "Conformational ensembles",
+    "topic_code": "E",
+    "provides": "equilibrium populations at scale"
+  },
+  {
+    "name": "EZSpecificity",
+    "year": 2025,
+    "month": 10,
+    "topic": "Specificity and kinetic parameters",
+    "topic_code": "S",
+    "provides": "match enzymes to their substrates"
+  },
+  {
+    "name": "PLACER",
+    "year": 2025,
+    "month": 11,
+    "topic": "Binding with conformational change",
+    "topic_code": "B",
+    "provides": "active-site ensembles with ligands"
+  },
+  {
+    "name": "SeqDance",
+    "year": 2026,
+    "month": 1,
+    "topic": "Dynamics predicted from sequence",
+    "topic_code": "D",
+    "provides": "language models trained on dynamic properties"
+  },
+  {
+    "name": "Mac-Diff",
+    "year": 2026,
+    "month": 2,
+    "topic": "Conformational ensembles",
+    "topic_code": "E",
+    "provides": "generate ensembles for proteins unseen in training"
+  },
+  {
+    "name": "Generative MD",
+    "year": 2026,
+    "month": 4,
+    "topic": "Metastable states, kinetics and pathways",
+    "topic_code": "K",
+    "provides": "bridge fs to ns time steps"
+  },
+  {
+    "name": "Allosteric pLM",
+    "year": 2026,
+    "month": 5,
+    "topic": "Allosteric sites",
+    "topic_code": "A",
+    "provides": "rank allosteric sites with an energy-landscape reading"
+  },
+  {
+    "name": "DeepPath",
+    "year": 2026,
+    "month": 5,
+    "topic": "Metastable states, kinetics and pathways",
+    "topic_code": "K",
+    "provides": "transition paths with physics labels"
+  },
+  {
+    "name": "Dyna-1",
+    "year": 2026,
+    "month": 8,
+    "topic": "Dynamics predicted from sequence",
+    "topic_code": "D",
+    "provides": "$\\\\mu$s--ms motion, from sequence"
+  },
+  {
+    "name": "ESMDynamic",
+    "year": 2026,
+    "month": 8,
+    "topic": "Dynamics predicted from sequence",
+    "topic_code": "D",
+    "provides": "dynamic contact maps from sequence"
+  },
+  {
+    "name": "MMAllo",
+    "year": 2026,
+    "month": 8,
+    "topic": "Allosteric sites",
+    "topic_code": "A",
+    "provides": "allosteric sites and their mutations"
+  },
+  {
+    "name": "IDPFold2",
+    "year": 2026,
+    "month": 12,
+    "topic": "Conformational ensembles",
+    "topic_code": "E",
+    "provides": "predict ensembles for multidomain proteins and complexes"
+  }
+]

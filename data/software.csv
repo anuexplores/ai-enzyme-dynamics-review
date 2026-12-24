@@ -1,0 +1,71 @@
+func,name,year,url
+MD engines,AMBER,1981,https://ambermd.org
+MD engines,CHARMM,1983,https://academiccharmm.org
+MD engines,GROMACS,1995,https://www.gromacs.org
+MD engines,LAMMPS,1995,https://www.lammps.org
+MD engines,NAMD,1999,https://www.ks.uiuc.edu/Research/namd/
+MD engines,Desmond,2006,https://www.deshawresearch.com/resources.html
+MD engines,OpenMM,2009,https://openmm.org
+MD engines,ACEMD,2009,https://www.acellera.com/acemd/
+Specialised hardware,Folding@home,2000,https://foldingathome.org
+Specialised hardware,Anton,2010,
+Protein force fields,OPLS,1988,
+Protein force fields,Cornell (ff94),1995,https://ambermd.org
+Protein force fields,CHARMM22/CMAP,1998,http://mackerell.umaryland.edu/charmm_ff.shtml
+Protein force fields,ff99SB,2006,https://ambermd.org
+Protein force fields,ff14SB,2015,https://ambermd.org
+Protein force fields,CHARMM36m,2017,http://mackerell.umaryland.edu/charmm_ff.shtml
+"Water, ligands, metals and set-up",TIP3P / TIP4P,1983,
+"Water, ligands, metals and set-up",GAFF,2004,https://ambermd.org/antechamber/gaff.html
+"Water, ligands, metals and set-up",CHARMM-GUI,2008,https://www.charmm-gui.org
+"Water, ligands, metals and set-up",CGenFF,2010,https://cgenff.com
+"Water, ligands, metals and set-up",ffTK,2013,https://www.ks.uiuc.edu/Research/vmd/plugins/fftk/
+"Water, ligands, metals and set-up",MCPB.py,2016,https://ambermd.org/AmberTools.php
+Core algorithms,SHAKE,1977,
+Core algorithms,Berendsen coupling,1984,
+Core algorithms,Particle mesh Ewald,1993,
+Core algorithms,LINCS,1997,
+Core algorithms,Velocity rescaling,2007,
+Enhanced sampling,Umbrella sampling,1977,
+Enhanced sampling,WHAM,1992,http://membrane.urmc.rochester.edu/?page_id=126
+Enhanced sampling,Replica exchange MD,1999,
+Enhanced sampling,Adaptive biasing force,2001,https://colvars.github.io
+Enhanced sampling,Metadynamics,2002,https://www.plumed.org
+Enhanced sampling,Well-tempered MetaD,2008,https://www.plumed.org
+Enhanced sampling,PLUMED,2009,https://www.plumed.org
+Enhanced sampling,Colvars,2013,https://colvars.github.io
+Enhanced sampling,VES,2014,https://www.plumed.org
+Enhanced sampling,SWISH,2016,
+Path sampling and kinetics,Weighted ensemble,1996,https://westpa.github.io/westpa/
+Path sampling and kinetics,Transition path sampling,2002,http://openpathsampling.org
+Path sampling and kinetics,Milestoning,2004,
+Path sampling and kinetics,Markov state models,2004,
+Path sampling and kinetics,Transition path theory,2009,
+Path sampling and kinetics,PyEMMA,2015,https://github.com/markovmodel/PyEMMA
+Path sampling and kinetics,WESTPA,2015,https://westpa.github.io/westpa/
+Path sampling and kinetics,MSMBuilder,2017,https://github.com/msmbuilder/msmbuilder
+Path sampling and kinetics,Enspara,2019,https://enspara.readthedocs.io
+Path sampling and kinetics,OpenPathSampling,2019,http://openpathsampling.org
+Path sampling and kinetics,Deeptime,2022,https://deeptime-ml.github.io
+Path sampling and kinetics,SEEKR2,2022,https://github.com/seekrcentral/seekr2
+Trajectory analysis and visualisation,VMD,1996,https://www.ks.uiuc.edu/Research/vmd/
+Trajectory analysis and visualisation,UCSF Chimera,2004,https://www.cgl.ucsf.edu/chimera/
+Trajectory analysis and visualisation,MDAnalysis,2011,https://www.mdanalysis.org
+Trajectory analysis and visualisation,cpptraj,2013,https://github.com/Amber-MD/cpptraj
+Trajectory analysis and visualisation,MDTraj,2015,https://www.mdtraj.org
+Pocket and tunnel detection,SASA,1971,
+Pocket and tunnel detection,LIGSITE,1997,
+Pocket and tunnel detection,CAVER,2006,https://caver.cz
+Pocket and tunnel detection,CASTp,2006,http://sts.bioe.uic.edu/castp/
+Pocket and tunnel detection,fpocket,2009,https://github.com/Discngine/fpocket
+Pocket and tunnel detection,MDpocket,2011,https://github.com/Discngine/fpocket
+Pocket and tunnel detection,POVME,2011,https://durrantlab.pitt.edu/povme2/
+Networks and allostery,"Elastic network, GNM",1996,http://www.bahargroup.org/prody/
+Networks and allostery,ProDy,2011,http://www.bahargroup.org/prody/
+Networks and allostery,NetworkView,2012,https://www.ks.uiuc.edu/Research/vmd/plugins/networkview/
+Networks and allostery,AlloSigMA,2017,https://allosigma.bii.a-star.edu.sg
+Networks and allostery,Ohm,2020,
+Networks and allostery,dynetan,2020,https://github.com/melomcr/dynetan
+Docking,DOCK,1982,https://dock.compbio.ucsf.edu
+Docking,AutoDock,1998,https://autodock.scripps.edu
+Docking,AutoDock Vina,2010,https://vina.scripps.edu

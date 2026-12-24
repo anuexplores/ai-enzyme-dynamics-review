@@ -1,0 +1,61 @@
+name,year,month,topic,topic_code,provides
+AlloPred,2015,10,Allosteric sites,A,rank pockets likely to be allosteric
+CryptoSite,2016,2,Cryptic pockets and binding sites,P,flag residues where pockets may open
+DeepSite,2017,5,Cryptic pockets and binding sites,P,locate ligand sites from structure
+VAMPnets,2017,12,"Metastable states, kinetics and pathways",K,"kinetic model, no hand-picked features"
+RAVE,2018,5,"Metastable states, kinetics and pathways",K,learns the coordinate while biasing
+TAE / VDE,2018,6,"Metastable states, kinetics and pathways",K,capture slow motions that TICA misses
+P2Rank,2018,8,Cryptic pockets and binding sites,P,rank binding sites at scale
+SRVs,2019,6,"Metastable states, kinetics and pathways",K,"nonlinear slow modes, no preset states"
+Boltzmann gen.,2019,9,Conformational ensembles,E,draw independent equilibrium samples with exact weights
+DeepDriveMD,2019,11,"Metastable states, kinetics and pathways",K,choose where to simulate next
+PASSer,2021,2,Allosteric sites,A,screen candidate allosteric pockets
+AlphaFold2,2021,7,Conformational ensembles,E,a reliable structure to start from
+DeepPocket,2021,8,Cryptic pockets and binding sites,P,segment the shape of a detected pocket
+Deep-TICA,2021,10,"Metastable states, kinetics and pathways",K,use learned slow modes as biasing CVs
+MSA subsample,2022,3,Conformational ensembles,E,obtain alternative functional states from AlphaFold2
+GraphVAMPNet,2022,4,"Metastable states, kinetics and pathways",K,kinetic model from the graph
+EquiBind,2022,7,Binding with conformational change,B,one-shot pose prediction
+PASSer2.0,2022,7,Allosteric sites,A,automated allosteric-site ranking
+idpGAN,2023,2,Conformational ensembles,E,ensembles for disordered regions
+AF2 pockets,2023,3,Cryptic pockets and binding sites,P,open cryptic pockets without running simulation
+PocketMiner,2023,3,Cryptic pockets and binding sites,P,cryptic pockets from one structure
+AF2-RAVE,2023,5,Conformational ensembles,E,rank AF2 states by Boltzmann weight
+DiffDock,2023,5,Binding with conformational change,B,blind docking as a diffusion process
+AF2 enzymes,2023,6,Conformational ensembles,E,map enzyme conformational heterogeneity for design
+mlcolvar,2023,7,"Metastable states, kinetics and pathways",K,one library for learned CVs
+AF-Cluster,2023,11,Conformational ensembles,E,states by clustering the alignment
+ITO,2023,12,"Metastable states, kinetics and pathways",K,dynamics at several time resolutions
+Timewarp,2023,12,"Metastable states, kinetics and pathways",K,MD steps far longer than an integrator
+UniKP,2023,12,Specificity and kinetic parameters,S,$k_\\mathrm{cat}$ and $K_\\mathrm{M}$ from sequence
+DynamicBind,2024,2,Binding with conformational change,B,pocket rearranges around the ligand
+NeuralPLexer,2024,2,Binding with conformational change,B,state-specific complexes
+AlphaFold3,2024,5,Binding with conformational change,B,"co-folds ligands, cofactors, ions"
+DiG,2024,5,Conformational ensembles,E,sample the equilibrium distribution
+Str2Str,2024,5,Conformational ensembles,E,"zero-shot sampling, no MD training data"
+Umol,2024,5,Binding with conformational change,B,flexible complexes from sequence alone
+Committor,2024,6,"Metastable states, kinetics and pathways",K,characterise the transition-state ensemble
+AlphaFlow,2024,7,Conformational ensembles,E,AlphaFold2 as an ensemble generator
+ConfDiff,2024,7,Conformational ensembles,E,force guidance keeps states physical
+SPIB-MetaD,2024,7,"Metastable states, kinetics and pathways",K,compute residence times from a learned coordinate
+Cfold,2024,8,Conformational ensembles,E,predict alternative folded conformations
+Boltz-1/Chai-1,2024,11,Binding with conformational change,B,co-fold proteins with ligands under a permissive licence
+MDGen,2024,12,"Metastable states, kinetics and pathways",K,"generate trajectories, not snapshots"
+ESM3,2025,1,Conformational ensembles,E,"sequence, structure and function"
+CatPred,2025,2,Specificity and kinetic parameters,S,"$k_\\mathrm{cat}$, $K_\\mathrm{M}$, $K_\\mathrm{i}$ with uncertainty"
+AFsample2,2025,3,Conformational ensembles,E,ensembles by perturbing AF2
+CataPro,2025,3,Specificity and kinetic parameters,S,$k_\\mathrm{cat}$ for enzyme engineering
+DeepAllo,2025,5,Allosteric sites,A,allosteric sites from a sequence model
+Boltz-2,2025,6,Binding with conformational change,B,structure together with binding affinity
+BioEmu,2025,7,Conformational ensembles,E,equilibrium populations at scale
+EZSpecificity,2025,10,Specificity and kinetic parameters,S,match enzymes to their substrates
+PLACER,2025,11,Binding with conformational change,B,active-site ensembles with ligands
+SeqDance,2026,1,Dynamics predicted from sequence,D,language models trained on dynamic properties
+Mac-Diff,2026,2,Conformational ensembles,E,generate ensembles for proteins unseen in training
+Generative MD,2026,4,"Metastable states, kinetics and pathways",K,bridge fs to ns time steps
+Allosteric pLM,2026,5,Allosteric sites,A,rank allosteric sites with an energy-landscape reading
+DeepPath,2026,5,"Metastable states, kinetics and pathways",K,transition paths with physics labels
+Dyna-1,2026,8,Dynamics predicted from sequence,D,"$\\mu$s--ms motion, from sequence"
+ESMDynamic,2026,8,Dynamics predicted from sequence,D,dynamic contact maps from sequence
+MMAllo,2026,8,Allosteric sites,A,allosteric sites and their mutations
+IDPFold2,2026,12,Conformational ensembles,E,predict ensembles for multidomain proteins and complexes

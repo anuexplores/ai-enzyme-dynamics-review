@@ -1,0 +1,422 @@
+[
+  {
+    "func": "MD engines",
+    "name": "AMBER",
+    "year": 1981,
+    "url": "https://ambermd.org"
+  },
+  {
+    "func": "MD engines",
+    "name": "CHARMM",
+    "year": 1983,
+    "url": "https://academiccharmm.org"
+  },
+  {
+    "func": "MD engines",
+    "name": "GROMACS",
+    "year": 1995,
+    "url": "https://www.gromacs.org"
+  },
+  {
+    "func": "MD engines",
+    "name": "LAMMPS",
+    "year": 1995,
+    "url": "https://www.lammps.org"
+  },
+  {
+    "func": "MD engines",
+    "name": "NAMD",
+    "year": 1999,
+    "url": "https://www.ks.uiuc.edu/Research/namd/"
+  },
+  {
+    "func": "MD engines",
+    "name": "Desmond",
+    "year": 2006,
+    "url": "https://www.deshawresearch.com/resources.html"
+  },
+  {
+    "func": "MD engines",
+    "name": "OpenMM",
+    "year": 2009,
+    "url": "https://openmm.org"
+  },
+  {
+    "func": "MD engines",
+    "name": "ACEMD",
+    "year": 2009,
+    "url": "https://www.acellera.com/acemd/"
+  },
+  {
+    "func": "Specialised hardware",
+    "name": "Folding@home",
+    "year": 2000,
+    "url": "https://foldingathome.org"
+  },
+  {
+    "func": "Specialised hardware",
+    "name": "Anton",
+    "year": 2010,
+    "url": ""
+  },
+  {
+    "func": "Protein force fields",
+    "name": "OPLS",
+    "year": 1988,
+    "url": ""
+  },
+  {
+    "func": "Protein force fields",
+    "name": "Cornell (ff94)",
+    "year": 1995,
+    "url": "https://ambermd.org"
+  },
+  {
+    "func": "Protein force fields",
+    "name": "CHARMM22/CMAP",
+    "year": 1998,
+    "url": "http://mackerell.umaryland.edu/charmm_ff.shtml"
+  },
+  {
+    "func": "Protein force fields",
+    "name": "ff99SB",
+    "year": 2006,
+    "url": "https://ambermd.org"
+  },
+  {
+    "func": "Protein force fields",
+    "name": "ff14SB",
+    "year": 2015,
+    "url": "https://ambermd.org"
+  },
+  {
+    "func": "Protein force fields",
+    "name": "CHARMM36m",
+    "year": 2017,
+    "url": "http://mackerell.umaryland.edu/charmm_ff.shtml"
+  },
+  {
+    "func": "Water, ligands, metals and set-up",
+    "name": "TIP3P / TIP4P",
+    "year": 1983,
+    "url": ""
+  },
+  {
+    "func": "Water, ligands, metals and set-up",
+    "name": "GAFF",
+    "year": 2004,
+    "url": "https://ambermd.org/antechamber/gaff.html"
+  },
+  {
+    "func": "Water, ligands, metals and set-up",
+    "name": "CHARMM-GUI",
+    "year": 2008,
+    "url": "https://www.charmm-gui.org"
+  },
+  {
+    "func": "Water, ligands, metals and set-up",
+    "name": "CGenFF",
+    "year": 2010,
+    "url": "https://cgenff.com"
+  },
+  {
+    "func": "Water, ligands, metals and set-up",
+    "name": "ffTK",
+    "year": 2013,
+    "url": "https://www.ks.uiuc.edu/Research/vmd/plugins/fftk/"
+  },
+  {
+    "func": "Water, ligands, metals and set-up",
+    "name": "MCPB.py",
+    "year": 2016,
+    "url": "https://ambermd.org/AmberTools.php"
+  },
+  {
+    "func": "Core algorithms",
+    "name": "SHAKE",
+    "year": 1977,
+    "url": ""
+  },
+  {
+    "func": "Core algorithms",
+    "name": "Berendsen coupling",
+    "year": 1984,
+    "url": ""
+  },
+  {
+    "func": "Core algorithms",
+    "name": "Particle mesh Ewald",
+    "year": 1993,
+    "url": ""
+  },
+  {
+    "func": "Core algorithms",
+    "name": "LINCS",
+    "year": 1997,
+    "url": ""
+  },
+  {
+    "func": "Core algorithms",
+    "name": "Velocity rescaling",
+    "year": 2007,
+    "url": ""
+  },
+  {
+    "func": "Enhanced sampling",
+    "name": "Umbrella sampling",
+    "year": 1977,
+    "url": ""
+  },
+  {
+    "func": "Enhanced sampling",
+    "name": "WHAM",
+    "year": 1992,
+    "url": "http://membrane.urmc.rochester.edu/?page_id=126"
+  },
+  {
+    "func": "Enhanced sampling",
+    "name": "Replica exchange MD",
+    "year": 1999,
+    "url": ""
+  },
+  {
+    "func": "Enhanced sampling",
+    "name": "Adaptive biasing force",
+    "year": 2001,
+    "url": "https://colvars.github.io"
+  },
+  {
+    "func": "Enhanced sampling",
+    "name": "Metadynamics",
+    "year": 2002,
+    "url": "https://www.plumed.org"
+  },
+  {
+    "func": "Enhanced sampling",
+    "name": "Well-tempered MetaD",
+    "year": 2008,
+    "url": "https://www.plumed.org"
+  },
+  {
+    "func": "Enhanced sampling",
+    "name": "PLUMED",
+    "year": 2009,
+    "url": "https://www.plumed.org"
+  },
+  {
+    "func": "Enhanced sampling",
+    "name": "Colvars",
+    "year": 2013,
+    "url": "https://colvars.github.io"
+  },
+  {
+    "func": "Enhanced sampling",
+    "name": "VES",
+    "year": 2014,
+    "url": "https://www.plumed.org"
+  },
+  {
+    "func": "Enhanced sampling",
+    "name": "SWISH",
+    "year": 2016,
+    "url": ""
+  },
+  {
+    "func": "Path sampling and kinetics",
+    "name": "Weighted ensemble",
+    "year": 1996,
+    "url": "https://westpa.github.io/westpa/"
+  },
+  {
+    "func": "Path sampling and kinetics",
+    "name": "Transition path sampling",
+    "year": 2002,
+    "url": "http://openpathsampling.org"
+  },
+  {
+    "func": "Path sampling and kinetics",
+    "name": "Milestoning",
+    "year": 2004,
+    "url": ""
+  },
+  {
+    "func": "Path sampling and kinetics",
+    "name": "Markov state models",
+    "year": 2004,
+    "url": ""
+  },
+  {
+    "func": "Path sampling and kinetics",
+    "name": "Transition path theory",
+    "year": 2009,
+    "url": ""
+  },
+  {
+    "func": "Path sampling and kinetics",
+    "name": "PyEMMA",
+    "year": 2015,
+    "url": "https://github.com/markovmodel/PyEMMA"
+  },
+  {
+    "func": "Path sampling and kinetics",
+    "name": "WESTPA",
+    "year": 2015,
+    "url": "https://westpa.github.io/westpa/"
+  },
+  {
+    "func": "Path sampling and kinetics",
+    "name": "MSMBuilder",
+    "year": 2017,
+    "url": "https://github.com/msmbuilder/msmbuilder"
+  },
+  {
+    "func": "Path sampling and kinetics",
+    "name": "Enspara",
+    "year": 2019,
+    "url": "https://enspara.readthedocs.io"
+  },
+  {
+    "func": "Path sampling and kinetics",
+    "name": "OpenPathSampling",
+    "year": 2019,
+    "url": "http://openpathsampling.org"
+  },
+  {
+    "func": "Path sampling and kinetics",
+    "name": "Deeptime",
+    "year": 2022,
+    "url": "https://deeptime-ml.github.io"
+  },
+  {
+    "func": "Path sampling and kinetics",
+    "name": "SEEKR2",
+    "year": 2022,
+    "url": "https://github.com/seekrcentral/seekr2"
+  },
+  {
+    "func": "Trajectory analysis and visualisation",
+    "name": "VMD",
+    "year": 1996,
+    "url": "https://www.ks.uiuc.edu/Research/vmd/"
+  },
+  {
+    "func": "Trajectory analysis and visualisation",
+    "name": "UCSF Chimera",
+    "year": 2004,
+    "url": "https://www.cgl.ucsf.edu/chimera/"
+  },
+  {
+    "func": "Trajectory analysis and visualisation",
+    "name": "MDAnalysis",
+    "year": 2011,
+    "url": "https://www.mdanalysis.org"
+  },
+  {
+    "func": "Trajectory analysis and visualisation",
+    "name": "cpptraj",
+    "year": 2013,
+    "url": "https://github.com/Amber-MD/cpptraj"
+  },
+  {
+    "func": "Trajectory analysis and visualisation",
+    "name": "MDTraj",
+    "year": 2015,
+    "url": "https://www.mdtraj.org"
+  },
+  {
+    "func": "Pocket and tunnel detection",
+    "name": "SASA",
+    "year": 1971,
+    "url": ""
+  },
+  {
+    "func": "Pocket and tunnel detection",
+    "name": "LIGSITE",
+    "year": 1997,
+    "url": ""
+  },
+  {
+    "func": "Pocket and tunnel detection",
+    "name": "CAVER",
+    "year": 2006,
+    "url": "https://caver.cz"
+  },
+  {
+    "func": "Pocket and tunnel detection",
+    "name": "CASTp",
+    "year": 2006,
+    "url": "http://sts.bioe.uic.edu/castp/"
+  },
+  {
+    "func": "Pocket and tunnel detection",
+    "name": "fpocket",
+    "year": 2009,
+    "url": "https://github.com/Discngine/fpocket"
+  },
+  {
+    "func": "Pocket and tunnel detection",
+    "name": "MDpocket",
+    "year": 2011,
+    "url": "https://github.com/Discngine/fpocket"
+  },
+  {
+    "func": "Pocket and tunnel detection",
+    "name": "POVME",
+    "year": 2011,
+    "url": "https://durrantlab.pitt.edu/povme2/"
+  },
+  {
+    "func": "Networks and allostery",
+    "name": "Elastic network, GNM",
+    "year": 1996,
+    "url": "http://www.bahargroup.org/prody/"
+  },
+  {
+    "func": "Networks and allostery",
+    "name": "ProDy",
+    "year": 2011,
+    "url": "http://www.bahargroup.org/prody/"
+  },
+  {
+    "func": "Networks and allostery",
+    "name": "NetworkView",
+    "year": 2012,
+    "url": "https://www.ks.uiuc.edu/Research/vmd/plugins/networkview/"
+  },
+  {
+    "func": "Networks and allostery",
+    "name": "AlloSigMA",
+    "year": 2017,
+    "url": "https://allosigma.bii.a-star.edu.sg"
+  },
+  {
+    "func": "Networks and allostery",
+    "name": "Ohm",
+    "year": 2020,
+    "url": ""
+  },
+  {
+    "func": "Networks and allostery",
+    "name": "dynetan",
+    "year": 2020,
+    "url": "https://github.com/melomcr/dynetan"
+  },
+  {
+    "func": "Docking",
+    "name": "DOCK",
+    "year": 1982,
+    "url": "https://dock.compbio.ucsf.edu"
+  },
+  {
+    "func": "Docking",
+    "name": "AutoDock",
+    "year": 1998,
+    "url": "https://autodock.scripps.edu"
+  },
+  {
+    "func": "Docking",
+    "name": "AutoDock Vina",
+    "year": 2010,
+    "url": "https://vina.scripps.edu"
+  }
+]
